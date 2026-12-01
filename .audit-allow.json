@@ -6,17 +6,12 @@
   },
   "https://github.com/advisories/GHSA-3g3m-2fjr-6pw4": {
     "package": "glob",
-    "reason": "Patched only in 14.0.2+; consumers pin ^10 (mocha@11) and ^13 (c8→test-exclude), so no in-range fix exists. DoS via AbortSignal bypass needs attacker-controlled cancellation timing/patterns — dev-only globbing of this repo's own files in test/lint tooling.",
+    "reason": "Patched only in 14.0.2+; consumers pin ^10 (mocha@11) and ^13 (c8\u2192test-exclude), so no in-range fix exists. DoS via AbortSignal bypass needs attacker-controlled cancellation timing/patterns \u2014 dev-only globbing of this repo's own files in test/lint tooling.",
     "expires": "2027-02-09"
   },
   "https://github.com/advisories/GHSA-g3hv-75wg-m249": {
     "package": "minimatch",
-    "reason": "Patched only in 11.0.1+; consumers pin ^9 (mocha@11) and ^10 (glob@13, eslint, typescript-estree), so no in-range fix exists. globparts-amplification DoS needs attacker-controlled glob patterns — dev-only matching of this repo's own file patterns.",
+    "reason": "Patched only in 11.0.1+; consumers pin ^9 (mocha@11) and ^10 (glob@13, eslint, typescript-estree), so no in-range fix exists. globparts-amplification DoS needs attacker-controlled glob patterns \u2014 dev-only matching of this repo's own file patterns.",
     "expires": "2027-02-09"
-  },
-  "https://github.com/advisories/GHSA-ghv9-86vm-4v8m": {
-    "package": "cross-spawn",
-    "reason": "Patched in 7.1.0+ published 2026-11-28 — inside the 7-day min-release-age quarantine until ~2026-12-05. Dev-only transitive dep (eslint, c8 via foreground-child). Remove once the patch ages out.",
-    "expires": "2026-12-15"
   }
 }
