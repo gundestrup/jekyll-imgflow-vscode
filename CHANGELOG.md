@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Security
+
+- Transitive `glob` is forced to `^14.0.6` via npm `overrides`, bypassing
+  the `mocha`/`c8` range block so Dependabot can apply the patched release;
+  the resolved glob advisories were removed from `.audit-allow.json`.
+
 ### Changed
 
 - npm dev-deps: `eslint` 10.14.0 → 10.15.0, `typescript-eslint` 8.72.2 →
