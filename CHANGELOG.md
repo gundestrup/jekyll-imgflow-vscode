@@ -8,6 +8,12 @@
   the `mocha`/`c8` range block so Dependabot can apply the patched release;
   the resolved glob advisories were removed from `.audit-allow.json`.
 
+### Fixed
+
+- CI: the Semgrep job installs the pinned release through `pipx` instead of
+  pulling the Docker Hub image, avoiding anonymous registry auth/rate-limit
+  failures.
+
 ### Changed
 
 - npm dev-deps: `eslint` 10.14.0 → 10.15.0, `typescript-eslint` 8.72.2 →
