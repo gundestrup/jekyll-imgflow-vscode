@@ -16,6 +16,8 @@
 
 ### Changed
 
+- `@vscode/test-electron` 3.1.0 → 4.0.0 (needs Node 24.5 or later) and
+  `SonarSource/sonarqube-scan-action` v8.5.1 → v9.0.0.
 - npm dev-deps: `eslint` 10.14.0 → 10.15.0, `typescript-eslint` 8.72.2 →
   8.73.0, `@vscode/vsce` 4.0.0 → 4.1.1 (`min-release-age=7` filtered the
   fresh releases: `markdownlint-cli2` 0.24.2, `vitest` 5.1.1,
