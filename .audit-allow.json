@@ -3,15 +3,5 @@
     "package": "braces",
     "reason": "No patched release (all <=3.0.3 affected). Dev-only transitive dep of markdownlint-cli2 globbing; exploitation needs attacker-controlled glob patterns committed to the repo.",
     "expires": "2027-01-06"
-  },
-  "https://github.com/advisories/GHSA-g3hv-75wg-m249": {
-    "package": "minimatch",
-    "reason": "Patched only in 11.0.1+; consumers pin ^9 (mocha@11) and ^10 (glob@13, eslint, typescript-estree), so no in-range fix exists. globparts-amplification DoS needs attacker-controlled glob patterns \u2014 dev-only matching of this repo's own file patterns.",
-    "expires": "2027-02-09"
-  },
-  "https://github.com/advisories/GHSA-c859-jr93-m5j4": {
-    "package": "minimatch",
-    "reason": "Patched only in 11.0.8+; consumers pin ^9 (mocha@11) and ^10 (glob@13, eslint, typescript-estree), so no in-range fix exists. minimatch.escape() mis-escaping matters only for attacker-controlled patterns \u2014 dev-only matching of this repo's own file patterns.",
-    "expires": "2027-02-09"
   }
 }

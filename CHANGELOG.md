@@ -7,6 +7,10 @@
 - Transitive `glob` is forced to `^14.0.6` via npm `overrides`, bypassing
   the `mocha`/`c8` range block so Dependabot can apply the patched release;
   the resolved glob advisories were removed from `.audit-allow.json`.
+- Transitive `minimatch` is forced to `^11.0.10` via npm `overrides`
+  (GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4, GHSA-3924-r96c-gp9w); its
+  entries were removed from `.audit-allow.json`.
+- Test fixture site: `addressable` 2.9.0 → 2.10.0.
 
 ### Fixed
 
